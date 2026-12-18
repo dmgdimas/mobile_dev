@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">RecyclerViewK25</string>
+    <string name="template">#%08X</string>
+</resources>
