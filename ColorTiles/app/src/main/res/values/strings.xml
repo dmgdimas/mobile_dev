@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">ColorTiles</string>
+    <string name="win_message">Победа! Все плитки одного цвета</string>
+</resources>
