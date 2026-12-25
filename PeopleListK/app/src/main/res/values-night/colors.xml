@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="person_item_background">#2B2926</color>
+    <color name="person_item_selected">#6A4E00</color>
+    <color name="person_item_text">#FFF4E0</color>
+</resources>
